@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find c:/Users/benav/OneDrive/Imagens/Pictures/Desktop/casalinho/public -name image* -o -name Image* -o -name IMAGE*)"
+    ]
+  }
+}
